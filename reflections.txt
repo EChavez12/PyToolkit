@@ -1,14 +1,39 @@
+"""Chapter 0: GitHub and PyToolkit Repository Setup"""
+
 1. What is a commit in your own words?
-A commit reffers to saving the changes made in VS Code to 
+
+A commit refers to saving the changes made in VS Code to 
 both the file and Github repository.
 
 2. What is the difference between push and pull?
+
 The main differences between push and pull are that push uploads 
-saved changes to Github, while Pulls download the latest 
+saved changes to Github, while Pull download the latest 
 changes from Github to my pc.
 
 3. Why use a branch instead of editing main directly?
+
 The reason we use a branch instead of editing main directly
-is that it prevents keeps my main base clean and safe from bugs,
-having a safe workspace like branches allowes to build new 
+is that it keeps my main base clean and safe from bugs,
+having a safe workspace like branches allows to build new 
 features or experiment.
+
+"""Chapter:0 VS Code and Python Setup"""
+
+1. Why use a virtual environment instead of system Python?
+    We use a virtual environments instead of system Python because 
+it lets projects to have their own independencies and python packages,
+this allows consistency to each project by preventing the interference 
+of each other.
+
+
+
+2. What does the Python extension add to VS Code?
+    What Python extensions add to VS Code are features such as error 
+detection, autocompletion of words/commands, debugging, etc. 
+Offering ease to the user, making writing and running code easier.
+
+3. What command shows your Python version?
+
+The command that shows in my Python version is python3 --version
+and it displays 3.15.2 or the current version your pc might have.
