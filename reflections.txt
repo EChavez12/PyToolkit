@@ -1,4 +1,4 @@
-"""Chapter 0: GitHub and PyToolkit Repository Setup"""
+                """Chapter 0: GitHub and PyToolkit Repository Setup"""
 
 1. What is a commit in your own words?
 
@@ -18,7 +18,8 @@ is that it keeps my main base clean and safe from bugs,
 having a safe workspace like branches allows to build new 
 features or experiment.
 
-"""Chapter:0 VS Code and Python Setup"""
+
+                """Chapter:0 VS Code and Python Setup"""
 
 1. Why use a virtual environment instead of system Python?
     We use a virtual environments instead of system Python because 
@@ -37,3 +38,19 @@ Offering ease to the user, making writing and running code easier.
 
 The command that shows in my Python version is python3 --version
 and it displays 3.15.2 or the current version your pc might have.
+
+
+                """Chapter:1 Argparse and PyToolkit CLI"""
+
+1. What does argparse add compared to sys.argv?
+    What argparse adds compared to sys.argv is automation. As shown in one of the examples from the slideshow, argparse acts like a "Barista." 
+It organizes commands, checks for errors, and helps determine whether the provided arguments are valid. sys.argv only gives you the raw data, so 
+it doesn't automatically check whether the command is valid.
+
+2. When would you use a subcommand?
+    You would use a subcommand when you want a specific action to be performed by the program. This helps with organization when multiple 
+tasks are being performed.
+
+3. What does action='store_true' do?
+
+It creates a switch that becomes True when included in the terminal command.
