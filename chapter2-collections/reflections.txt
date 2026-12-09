@@ -1,0 +1,14 @@
+"""Chapter:2 Collections and Word Stats"""
+
+What does Counter count automatically?
+    Counter is a tool made to instantly count and organize hashable objects 
+without writing manual loop logic.
+
+How is defaultdict different from dict?
+    The main difference between Defaultdict from dict is that it automatically 
+generates default values for missing keys, eliminating the need to handle exception checks.
+
+Why normalize words to lowercase?
+    We normalize words to lowercase because strings and dictionary keys are case sensitive, 
+without normalization, the same word with different capitalization would be considdred 
+as separate words.
