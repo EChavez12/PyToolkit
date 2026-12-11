@@ -1,0 +1,16 @@
+"""Chapter: 3 Contextlib and Safe File I/O"""
+
+Why use with open instead of open alone?
+    The reason we use with open instead of open alone is because, python automatically closes the
+file after it finishes reading or working with it. This helps prevent resources from being left
+open, even if an error occurs.
+
+What does redirect_stdout do?
+    What redirect_stdout does, is redirects printed output away from the terminal and into another
+destination, such as a buffer. This allows Python to capture and store printed messages instead
+of displaying them directly.
+
+When is a context manager useful?
+    Some ways a context manager can be useful is, when python needs to manage resources such as, 
+files, connections, or temporary changes. It helps ensure that resources are properly handled and 
+cleaned up after use.

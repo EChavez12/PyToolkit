@@ -1,14 +1,6 @@
-# MARK: - hello.py
-
-# Contents of the hello.py 
-
 """Chapter 0: VS Code and Python Setup"""
 
 print("Hello from PyToolkit!")
-
-# MARK: - pytoolkit.py
-
-# Contents of the pytoolkit.py
 
 """ Chapter 1: PyToolkit CLI """
 #!/usr/bin/env python3
