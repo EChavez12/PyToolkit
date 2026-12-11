@@ -1,5 +1,4 @@
 # Chapter 2: Collections and Word Stats
-# MARK: - pytoolkit.py
 
 import argparse
 from collections import Counter, defaultdict
