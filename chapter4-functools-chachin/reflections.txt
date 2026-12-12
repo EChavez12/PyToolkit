@@ -1,0 +1,9 @@
+"""Chapter: 4 Functools Catching and Partials"""
+
+What does lru_cache save?
+    Lru_cache saves previously calculated function results. Just like a history search bar, it stores previous results so they can be quickly called back whenever they're needed. It's similar to a notebook that keeps track of previous calculations instead of having to repeat them.
+What problem does wraps solve?
+    Wraps solves the problem of decorators overwriting the original function's metadata. It preserves information such as the original function's name, documentation, and annotations when another function wraps it.
+
+When is partial better than a lambda?
+    Partial is better when you're reusing an existing function and want to preset specific arguments. Instead of creating another function with a lambda, partial allows you to lock in certain argument values, making the code cleaner and easier to reuse. Just like having a default recepie for a dish, instead of looking for all the ingridients each time.
