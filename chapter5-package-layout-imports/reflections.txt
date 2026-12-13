@@ -1,0 +1,7 @@
+"""Chapter: 5 Package Layout and Imports"""
+
+What does __init__.py do?
+
+Why use python -m?
+
+What is a relative import?
