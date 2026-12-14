@@ -1,0 +1,8 @@
+What does yield do?
+    Yield is a Python keyword that allow a function to produce a value and temporarely pauses the execusion without finalizing the function. If another value is requested the function will resume from where it was stopped.
+
+Why stream instead of read()?
+    We use stream isntead of read() because it allows python to read and process data into smaller fragments, such as one line at a time, instead of loading the whole file. It's as if you cooked, clean, and prepare all at once, instead of one at the time.
+
+What is lazy evaluation?
+    Lazy evaluation is a programming tool that values are generated or calculations are done when they're needed, rather than generating everything in advance.
