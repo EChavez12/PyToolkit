@@ -1,7 +1,10 @@
 """Chapter: 5 Package Layout and Imports"""
 
 What does __init__.py do?
+    __init__.py identifies a folder as a Python Package. It allows Python to organize related modules into one package and makes it easier to import code from specific modules.
 
 Why use python -m?
+    We use python -m to run a Python module as a program. It tells python to look for the module and excute it while keeping its package context intact. It's really helpful when working with packages and relative imports.
 
 What is a relative import?
+    A relive import allows us to import code from another module thats in the same package using (.) instead of writing the full package name.
