@@ -1,0 +1,8 @@
+Why load plugins at runtime?
+    We load plugins at runtime because it allows the program to add functions in a dynamic way, only when it's necessary. This allows the program to be more flexible, allowing us to add new tools without modifying the main code.
+
+What does import_module return?
+    What import_module returns is a module object that represents the imported module, this object allows us to acces functions, variables, and other elements that are found within the module.
+
+How do plugins keep core code small?
+    The way plugins keep a core code small is by separating the additional functions in the independent modules. This allows us to add, modify, or eliminate functions withing having to make big changes in the main code.
